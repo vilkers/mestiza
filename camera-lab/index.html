@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Laboratório de câmera · Mestiza</title>
+<style>
+:root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;background:#09111f;color:#f1ebdb}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 78% 18%,#20334e,#09111f 65%)}[hidden]{display:none!important}main{min-height:100svh;display:grid;place-items:center;padding:24px}.card{width:min(100%,470px);border:1px solid #3d4a5f;border-radius:7px;background:#111c2bdc;padding:clamp(24px,7vw,45px);box-shadow:0 20px 90px #0004}.card img{display:block;width:44px;max-height:40px;object-fit:contain;filter:brightness(0) invert(92%) sepia(9%) saturate(211%) hue-rotate(358deg);margin:0 0 35px}.tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f1cf56;margin:0 0 12px;font-family:ui-monospace,monospace}h1{font:400 clamp(43px,8vw,63px)/.95 Georgia,serif;letter-spacing:-.06em;margin:0 0 26px}label{display:block;font-size:13px;margin-bottom:9px}input{width:100%;border:1px solid #536179;background:#0b1422;color:#fff;font:inherit;font-size:16px;padding:12px 13px;border-radius:4px}button{display:block;border:1px solid transparent;border-radius:4px;padding:12px 17px;background:#f1cf56;color:#111724;font:700 13px Arial,Helvetica,sans-serif;margin-top:13px;cursor:pointer}button:disabled{opacity:.6;cursor:wait}:focus-visible{outline:2px solid #f1cf56;outline-offset:4px}#msg{font-size:13px;min-height:20px;color:#bec6d3;margin:15px 0 0;line-height:1.5}iframe{display:block;width:100%;height:100svh;border:0;background:#09111f}
+</style>
+</head>
+<body>
+<main id="gate">
+  <section class="card">
+    <img src="/assets/logo/logo-site-flat.png" alt="Mestiza">
+    <p class="tag">Acesso reservado</p>
+    <h1>Laboratório<br>de câmera.</h1>
+    <form id="access">
+      <label for="key">Senha de acesso</label>
+      <input id="key" type="password" autocomplete="current-password" required>
+      <button id="submit" type="submit">Entrar →</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<iframe id="lab" title="Laboratório de câmera Mestiza" hidden></iframe>
+<script>
+const parts = ["./lab-d067d72129-1.bin","./lab-d067d72129-2.bin","./lab-d067d72129-3.bin","./lab-d067d72129-4.bin","./lab-d067d72129-5.bin","./lab-d067d72129-6.bin","./lab-d067d72129-7.bin","./lab-d067d72129-8.bin","./lab-d067d72129-9.bin","./lab-d067d72129-10.bin","./lab-d067d72129-11.bin","./lab-d067d72129-12.bin","./lab-d067d72129-13.bin","./lab-d067d72129-14.bin","./lab-d067d72129-15.bin","./lab-d067d72129-16.bin","./lab-d067d72129-17.bin","./lab-d067d72129-18.bin","./lab-d067d72129-19.bin","./lab-d067d72129-20.bin","./lab-d067d72129-21.bin","./lab-d067d72129-22.bin","./lab-d067d72129-23.bin","./lab-d067d72129-24.bin"];
+const rounds = 600000;
+const form = document.getElementById('access');
+const button = document.getElementById('submit');
+const field = document.getElementById('key');
+const msg = document.getElementById('msg');
+const lab = document.getElementById('lab');
+let encrypted;
+function load() {
+  return Promise.all(parts.map(async path => {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error('Não foi possível carregar a página. Tente novamente.');
+    return new Uint8Array(await response.arrayBuffer());
+  })).then(chunks => {
+    const joined = new Uint8Array(chunks.reduce((sum, chunk) => sum + chunk.length, 0));
+    let offset = 0;
+    for (const chunk of chunks) { joined.set(chunk, offset); offset += chunk.length; }
+    return joined;
+  }).catch(err => { encrypted = undefined; throw err; });
+}
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (button.disabled) return;
+  button.disabled = true;
+  msg.textContent = 'Abrindo…';
+  const password = field.value.trim();
+  field.value = '';
+  try {
+    if (!crypto.subtle || typeof DecompressionStream === 'undefined') throw new Error('Abra em um navegador atualizado com HTTPS.');
+    const payload = await (encrypted ??= load());
+    const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({ name:'PBKDF2', salt:payload.slice(0,16), iterations:rounds, hash:'SHA-256' }, material, { name:'AES-GCM', length:256 }, false, ['decrypt']);
+    let clear;
+    try { clear = await crypto.subtle.decrypt({ name:'AES-GCM', iv:payload.slice(16,28) }, key, payload.slice(28)); }
+    catch { throw new Error('Senha incorreta. Tente novamente.'); }
+    const html = await new Response(new Blob([clear]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    document.getElementById('gate').hidden = true;
+    lab.srcdoc = html;
+    lab.hidden = false;
+    lab.focus();
+  } catch (err) { msg.textContent = err.message; field.focus(); }
+  finally { button.disabled = false; }
+});
+</script>
+</body>
+</html>
