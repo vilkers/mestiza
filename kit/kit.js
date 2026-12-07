@@ -15,6 +15,11 @@
   const readMd=el=>el.textContent.replace(/^\n/,'');
   const icon={copy:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',down:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v13M6 11l6 6 6-6M5 20h14"/></svg>',open:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>'};
 
+  document.querySelectorAll('[data-copy-target]').forEach(button=>{
+    const target=document.getElementById(button.dataset.copyTarget);
+    if(target)button.addEventListener('click',()=>copy(target.textContent.trim()));
+  });
+
   // Página de uma skill: o .md vive num <script type="text/plain" data-skill-md>.
   const src=document.querySelector('script[data-skill-md]');
   if(src){
@@ -40,10 +45,16 @@
         if(s.tags?.length){const t=el('div','tags');s.tags.forEach(x=>t.append(el('span','mono',x)));main.append(t)}
         const dl=el('dl');[['Para',s.para],['Usa',s.ferramentas],['Arquivo',s.arquivo],['Versão',s.versao],['Atualizada',s.atualizada]].forEach(([k,v])=>{if(!v)return;dl.append(el('dt','mono',k),el('dd',null,v))});
         const act=el('div','actions');
-        const open=el('a','pill solid');open.href=s.pagina;open.innerHTML='Abrir ficha '+icon.open;
-        const dlb=el('button','pill');dlb.type='button';dlb.innerHTML='Baixar .md '+icon.down;
-        dlb.addEventListener('click',async()=>{dlb.disabled=true;try{save(await fetchMd(s),s.arquivo)}catch{say('Abra a ficha para baixar')}dlb.disabled=false});
-        act.append(open,dlb);li.append(main,dl,act);list.append(li);
+        const open=el('a','pill solid',s.acao||'Abrir ficha');
+        open.href=s.pagina;
+        open.insertAdjacentHTML('beforeend',icon.open);
+        act.append(open);
+        if(s.arquivo){
+          const dlb=el('button','pill');dlb.type='button';dlb.innerHTML='Baixar .md '+icon.down;
+          dlb.addEventListener('click',async()=>{dlb.disabled=true;try{save(await fetchMd(s),s.arquivo)}catch{say('Abra a ficha para baixar')}dlb.disabled=false});
+          act.append(dlb);
+        }
+        li.append(main,dl,act);list.append(li);
       });
     }).catch(()=>{list.append(el('li','empty mono','Não foi possível carregar a lista de skills.'))});
   }

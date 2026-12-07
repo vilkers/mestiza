@@ -1,0 +1,93 @@
+.ifb-process .hero {
+  background: radial-gradient(ellipse at 78% 20%, #57192b 0%, #270d16 38%, #0b080a 75%);
+}
+
+.ifb-process .hero h1 span {
+  text-align: left;
+  margin-inline: 0;
+}
+
+.ifb-process .body {
+  min-width: 0;
+}
+
+.process-steps {
+  display: grid;
+  row-gap: 24px;
+  padding-inline-start: 26px;
+  margin: 32px 0 0;
+}
+
+.process-steps li {
+  padding-inline-start: 8px;
+}
+
+.process-steps li::marker {
+  color: #bc838f;
+}
+
+.process-steps h3, .review h3 {
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.process-steps p, .review p {
+  margin: 0;
+}
+
+.asset-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.asset-links a {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  min-height: 78px;
+  border: 1px solid #ffffff30;
+  border-radius: 10px;
+  line-height: 1.35;
+}
+
+.asset-links a:hover {
+  border-color: #b78191;
+  background: #26131a;
+}
+
+.asset-links b {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.asset-links span {
+  font-size: 13px;
+  color: #bfb4b8;
+}
+
+.ifb-process .prompt {
+  margin: 20px 0;
+}
+
+.review {
+  margin-top: 28px;
+}
+
+@media (max-width: 620px) {
+  .asset-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+.asset-heading {
+  font-size: 19px;
+  margin: 32px 0 12px;
+}
+
+.asset-heading + .asset-links {
+  margin-top: 0;
+}

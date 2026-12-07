@@ -1,6 +1,30 @@
 {
   "skills": [
     {
+      "nome": "Laboratório de câmera",
+      "pagina": "/camera-lab/",
+      "acao": "Abrir laboratório",
+      "resumo": "Ensaie movimentos de câmera na arquibancada 3D. São dez presets, do plano aberto aos closes de figurino. Exporte o vídeo-guia ou a cena GLB com a câmera animada.",
+      "ferramentas": "Navegador, Three.js",
+      "tags": [
+        "Câmera",
+        "3D",
+        "Vídeo-guia"
+      ]
+    },
+    {
+      "nome": "iFood Benefícios · Mascote Vermelhão",
+      "pagina": "/kit/ifood-beneficios/",
+      "acao": "Ver processo",
+      "resumo": "Como a fantasia de cartão ganhou um estúdio de Natal com árvore, cartas e computador de tubo. Consulte o character sheet, os testes de set, o look aprovado e os JPGs.",
+      "ferramentas": "Magnific, Nano Banana Pro",
+      "tags": [
+        "Direção de arte",
+        "Personagem",
+        "Set"
+      ]
+    },
+    {
       "nome": "Kit Motion",
       "pagina": "/kit/motion/",
       "arquivo": "mestiza-motion.md",
