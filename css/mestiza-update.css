@@ -13,8 +13,36 @@
 
 /* Round 2: substantial display type, smaller invitation and consistent work banners. */
 h1,h2,h3,.footer-invite{font-family:var(--display);font-weight:500}.manifesto-poster h1,.manifesto-poster h1 span,.manifesto-poster h1 em{font-family:var(--display);font-weight:500;line-height:.99;letter-spacing:-.055em}.manifesto-poster h1{font-size:clamp(70px,10.5vw,165px);padding-top:6vh;padding-bottom:9vh}.studio-copy h2{font-weight:500;line-height:1.03;font-size:clamp(58px,7.5vw,115px);max-width:15ch}.selected-work-heading h2{font-weight:500;font-size:clamp(32px,4vw,58px)}.case-heading h1{font-weight:500;font-size:clamp(60px,9vw,135px);line-height:1.03}.work-intro h1{font-weight:500;font-size:clamp(70px,9vw,135px)}
-.project-motion{opacity:0;transition:opacity .25s ease}.project-motion.has-frame{opacity:1}.project-still.is-coin-poster{object-fit:contain!important;padding:clamp(90px,17vh,190px) clamp(45px,27vw,450px);background:#000}.project-motion[poster]{background:transparent}.work-list{padding-bottom:0}.portfolio-banners{display:flex;flex-direction:column;gap:20px;padding-top:20px;padding-bottom:70px}.portfolio-banners .project-banner,.work-list .project-banner{height:76svh;min-height:560px}.portfolio-banners .project-banner h2{font-size:clamp(70px,9vw,145px);max-width:12ch;line-height:.99}.project-banner-link{z-index:2}.project-banner-meta{letter-spacing:.02em}.project-banner-cta{width:max-content}.contact-scene{min-height:240px;margin-bottom:20px}.contact-scene .footer-invite{font:500 clamp(40px,6.4vw,94px)/1.05 var(--display);letter-spacing:-.055em;padding:38px 0}.footer-invite>span{justify-content:space-between}.contact-scene .contact-coin{width:190px;top:calc(50% - 95px);left:calc(50% - 95px)!important;opacity:.55!important}.footer-email{font-size:clamp(22px,3.7vw,56px);margin-bottom:35px}
-@media(max-width:700px){.manifesto-poster h1{font-size:18.4vw;line-height:1.02;padding-top:15vh;padding-bottom:12vh}.manifesto-poster h1 em{margin-left:3vw}.studio-copy h2{font-size:12.4vw;line-height:1.05}.selected-work-heading h2{font-size:34px}.case-heading h1{font-size:15vw}.work-intro h1{font-size:19vw}.project-still.is-coin-poster{padding:180px 70px}.work-list .project-banner,.portfolio-banners .project-banner{height:72svh;min-height:490px}.portfolio-banners{gap:12px;padding-top:12px;padding-bottom:45px}.portfolio-banners .project-banner h2{font-size:19vw;line-height:1.02;max-width:12ch}.work-list .project-banner-link{padding:40px 6vw 50px;gap:26px}.project-banner-meta{font-size:8px}.contact-scene{min-height:165px}.contact-scene .footer-invite{font-size:10.3vw;padding:25px 0}.contact-scene .contact-coin{width:120px;left:calc(50% - 60px)!important;top:calc(50% - 60px)}.footer-email{font-size:6vw}.footer-overline{padding-bottom:5px}}
+.project-motion{opacity:0;transition:opacity .25s ease}.project-motion.has-frame{opacity:1}.project-motion[poster]{background:transparent}.work-list{padding-bottom:0}.portfolio-banners{display:flex;flex-direction:column;gap:20px;padding-top:20px;padding-bottom:70px}.portfolio-banners .project-banner,.work-list .project-banner{height:76svh;min-height:560px}.portfolio-banners .project-banner h2{font-size:clamp(70px,9vw,145px);max-width:12ch;line-height:.99}.project-banner-link{z-index:2}.project-banner-meta{letter-spacing:.02em}.project-banner-cta{width:max-content}.contact-scene{min-height:240px;margin-bottom:20px}.contact-scene .footer-invite{font:500 clamp(40px,6.4vw,94px)/1.05 var(--display);letter-spacing:-.055em;padding:38px 0}.footer-invite>span{justify-content:space-between}.contact-scene .contact-coin{width:190px;top:calc(50% - 95px);left:calc(50% - 95px)!important;opacity:.55!important}.footer-email{font-size:clamp(22px,3.7vw,56px);margin-bottom:35px}
+@media(max-width:700px){.manifesto-poster h1{font-size:18.4vw;line-height:1.02;padding-top:15vh;padding-bottom:12vh}.manifesto-poster h1 em{margin-left:3vw}.studio-copy h2{font-size:12.4vw;line-height:1.05}.selected-work-heading h2{font-size:34px}.case-heading h1{font-size:15vw}.work-intro h1{font-size:19vw}.work-list .project-banner,.portfolio-banners .project-banner{height:72svh;min-height:490px}.portfolio-banners{gap:12px;padding-top:12px;padding-bottom:45px}.portfolio-banners .project-banner h2{font-size:19vw;line-height:1.02;max-width:12ch}.work-list .project-banner-link{padding:40px 6vw 50px;gap:26px}.project-banner-meta{font-size:8px}.contact-scene{min-height:165px}.contact-scene .footer-invite{font-size:10.3vw;padding:25px 0}.contact-scene .contact-coin{width:120px;left:calc(50% - 60px)!important;top:calc(50% - 60px)}.footer-email{font-size:6vw}.footer-overline{padding-bottom:5px}}
 @media(prefers-reduced-motion:reduce){.project-motion{display:none}}
 
 .studio-copy h2{max-width:16ch}.studio-copy .copy-columns{max-width:960px;line-height:1.55}@media(max-width:700px){.studio-copy h2{font-size:12.3vw}.studio-copy .copy-columns{max-width:34ch}}
+
+.project-motion[data-project-video] {
+  opacity: 1;
+  transition: none;
+}
+.manifesto-poster.project-banner {
+  display: flex;
+  flex-direction: column;
+}
+.manifesto-poster .poster-bottom {
+  margin-top: auto;
+  padding-top: 24px;
+  justify-content: space-between;
+}
+#manifesto-title {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(.875rem, 1.3vw, 1.125rem) !important;
+  line-height: 1.3 !important;
+  letter-spacing: -.02em !important;
+}
+@media (max-width: 700px) {
+  .manifesto-poster .poster-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+}

@@ -19,11 +19,11 @@
     }, {once: true});
     loop.src = source;
   };
-  const stopLoop = () => { loop.pause(); loop.classList.remove('is-playing'); toggle.hidden = true; };
+  const stopLoop = () => { loop.pause(); toggle.hidden = true; };
   const startLoop = async () => {
     if (reducedMotion.matches || navigator.connection?.saveData || userPaused || !openingVisible || document.hidden) return;
     selectLoopSource();
-    try { await loop.play(); loop.classList.add('is-playing'); toggle.hidden = false; } catch { stopLoop(); }
+    try { await loop.play(); toggle.hidden = false; } catch { stopLoop(); }
   };
   toggle.addEventListener('click', () => {
     userPaused = !userPaused;
