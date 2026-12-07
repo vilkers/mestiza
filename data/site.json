@@ -156,105 +156,299 @@
       "id": "decolar",
       "name": "Decolar",
       "title": "Decolar",
-      "description": "Um hotel vira cenário para música, futebol e encontros improváveis. Estudos de imagem e movimento: elenco, cenografia e câmera construídos dentro do mesmo universo visual.",
-      "discipline": "Direção de arte / Imagem e movimento",
+      "selected": true,
+      "status": "published",
+      "revision": "20261207-portfolio",
+      "cover": "cantor",
+      "discipline": "Direção de arte · Imagem e movimento",
+      "description": "Um hotel vira cenário para música e encontros improváveis. Estudos de elenco, cenografia e câmera dentro do mesmo universo visual.",
+      "media": [
+        {
+          "id": "cantor",
+          "src": "assets/projects/decolar/cantor.mp4",
+          "poster": "assets/projects/decolar/cantor.webp",
+          "type": "video",
+          "selected": true,
+          "x": 50,
+          "y": 42,
+          "alt": "Homem de bigode canta olhando para a câmera no hotel",
+          "loop": true
+        },
+        {
+          "id": "elenco",
+          "src": "assets/projects/decolar/elenco.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Músicos e instrumentos em uma suíte de hotel"
+        },
+        {
+          "id": "hotel",
+          "src": "assets/projects/decolar/hotel.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Cantor de uniforme roxo em close, com a equipe ao fundo"
+        },
+        {
+          "id": "corredor",
+          "src": "assets/projects/decolar/corredor.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Cantor com uma escaleta em um carrinho de bagagem"
+        },
+        {
+          "id": "retrato",
+          "src": "assets/projects/decolar/retrato.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Camareira usa um telefone com a marca Decolar"
+        }
+      ]
+    },
+    {
+      "id": "mercado-livre",
+      "name": "Mercado Livre",
+      "title": "Mercado Livre",
+      "selected": true,
+      "status": "published",
+      "revision": "20261207-portfolio",
       "cover": "archive-02",
+      "discipline": "Direção de arte · Imagem",
+      "description": "Produto, futebol e entretenimento. Estudos que levam o amarelo da marca para cenários, objetos e situações.",
       "media": [
         {
           "id": "archive-02",
           "src": "assets/work/02.jpg",
           "type": "image",
           "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. músicos no hotel"
+          "x": 55,
+          "y": 48,
+          "alt": "Personagens de uma ação Mercado Livre em um cenário de tons quentes"
         },
         {
-          "id": "6A0EhTqiJO",
-          "src": "assets/projects/decolar/6A0EhTqiJO.webp",
+          "id": "archive-29",
+          "src": "assets/work/29.jpg",
           "type": "image",
           "selected": true,
           "x": 50,
           "y": 50,
-          "alt": "Decolar. estudo de imagem 1"
+          "alt": "Participantes mostram uma caixa amarela do Mercado Livre em um estúdio"
         },
         {
-          "id": "jU4mRsJLD0",
-          "src": "assets/projects/decolar/jU4mRsJLD0.webp",
+          "id": "archive-37",
+          "src": "assets/work/37.jpg",
           "type": "image",
           "selected": true,
           "x": 50,
           "y": 50,
-          "alt": "Decolar. estudo de imagem 2"
-        },
-        {
-          "id": "Sy3Xc48Ub8",
-          "src": "assets/projects/decolar/Sy3Xc48Ub8.webp",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de imagem 3"
-        },
-        {
-          "id": "Sy3XPAlUb8",
-          "src": "assets/projects/decolar/Sy3XPAlUb8.webp",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de imagem 4"
-        },
-        {
-          "id": "Lw9DJl9swO",
-          "src": "assets/projects/decolar/Lw9DJl9swO.webp",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de imagem 5"
-        },
-        {
-          "id": "jU4M7dmLD0",
-          "src": "assets/projects/decolar/jU4M7dmLD0.webp",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de imagem 6"
-        },
-        {
-          "id": "N2cfVqR6D9",
-          "src": "assets/projects/decolar/N2cfVqR6D9.webp",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de imagem 7"
-        },
-        {
-          "id": "gOiCz8OSXO",
-          "src": "assets/projects/decolar/gOiCz8OSXO.mp4",
-          "poster": "assets/projects/decolar/6A0EhTqiJO.webp",
-          "type": "video",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. elenco e instrumentos em cena"
-        },
-        {
-          "id": "Sy3CdAFUb8",
-          "src": "assets/projects/decolar/Sy3CdAFUb8.mp4",
-          "poster": "assets/projects/decolar/N2cfVqR6D9.webp",
-          "type": "video",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Decolar. estudo de filme no hotel"
+          "alt": "Ação do Mercado Livre à beira do gramado"
         }
-      ],
+      ]
+    },
+    {
+      "id": "ifood",
+      "name": "iFood",
+      "title": "iFood",
       "selected": true,
-      "status": "wip"
+      "status": "published",
+      "revision": "20261207-portfolio",
+      "cover": "black-friday-capa",
+      "discipline": "Black Friday · Direção de arte",
+      "description": "A Black Friday do iFood ganha uma esteira de ofertas. Estudos de personagem, cenografia e enquadramento para a campanha.",
+      "media": [
+        {
+          "id": "black-friday-capa",
+          "src": "assets/projects/ifood/black-friday-capa.webp",
+          "type": "image",
+          "selected": true,
+          "x": 55,
+          "y": 47,
+          "alt": "Personagem de roupa vermelha olha para a câmera ao lado da esteira curva de sacolas iFood"
+        },
+        {
+          "id": "esteira-sacolas",
+          "src": "assets/projects/ifood/esteira-sacolas.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Personagem aparece atrás de sacolas iFood alinhadas na esteira"
+        },
+        {
+          "id": "dentro-da-sacola",
+          "src": "assets/projects/ifood/dentro-da-sacola.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Personagem abre uma sacola e aparece em um plano visto de dentro"
+        },
+        {
+          "id": "produto-na-esteira",
+          "src": "assets/projects/ifood/produto-na-esteira.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Produto aparece sobre uma curva da esteira, visto de cima"
+        }
+      ]
+    },
+    {
+      "id": "ifood-beneficios",
+      "name": "iFood Benefícios",
+      "title": "iFood Benefícios",
+      "selected": true,
+      "status": "published",
+      "revision": "20261207-portfolio",
+      "cover": "ifb-marilia",
+      "discipline": "Seleção de trabalhos · Direção de arte",
+      "description": "Uma seleção de imagens criadas para a marca, de estudos de produto a cenas de campanha e peças de mídia.",
+      "media": [
+        {
+          "id": "ifb-marilia",
+          "src": "assets/projects/ifood-beneficios/ifb-marilia.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Entrevista em escritório com figurino marsala e mesa em primeiro plano"
+        },
+        {
+          "id": "ifb-selva-de-pedras",
+          "src": "assets/projects/ifood-beneficios/ifb-selva-de-pedras.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Personagem fala para a câmera entre baias de um escritório"
+        },
+        {
+          "id": "ifb-ooh",
+          "src": "assets/projects/ifood-beneficios/ifb-ooh.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Peça do iFood Benefícios em uma tela dentro de um elevador"
+        },
+        {
+          "id": "ifb-cartao-editorial",
+          "src": "assets/projects/ifood-beneficios/ifb-cartao-editorial.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Mãos seguram o cartão vermelho em um retrato de figurino marsala"
+        },
+        {
+          "id": "ifb-yoga",
+          "src": "assets/projects/ifood-beneficios/ifb-yoga.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Pessoa pratica ioga entre as mesas de um escritório"
+        },
+        {
+          "id": "ifb-cartao-produto",
+          "src": "assets/projects/ifood-beneficios/ifb-cartao-produto.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Mão apresenta o cartão vermelho iFood Benefícios sobre fundo em tom quente"
+        },
+        {
+          "id": "ifb-escritorio",
+          "src": "assets/projects/ifood-beneficios/ifb-escritorio.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Mesa e poltronas junto à janela de um escritório à noite"
+        }
+      ]
+    },
+    {
+      "id": "mascote-vermelhao",
+      "name": "Mascote Vermelhão",
+      "title": "Mascote Vermelhão",
+      "selected": true,
+      "status": "published",
+      "revision": "20261207-portfolio",
+      "cover": "capa",
+      "discipline": "iFood Benefícios · Natal",
+      "description": "O cartão iFood Benefícios virou uma fantasia de Natal. No seu escritório, o Vermelhão lê cartas entre um computador de tubo, uma mesa de teca e um pinheiro enfeitado com cartões.",
+      "media": [
+        {
+          "id": "capa",
+          "src": "assets/projects/mascote-vermelhao/capa.webp",
+          "type": "image",
+          "selected": true,
+          "x": 72,
+          "y": 50,
+          "alt": "Mascote Vermelhão ao lado de um computador de tubo e uma árvore de Natal"
+        },
+        {
+          "id": "arvore",
+          "src": "assets/projects/mascote-vermelhao/arvore.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Vermelhão visto através dos galhos da árvore de Natal"
+        },
+        {
+          "id": "crt",
+          "src": "assets/projects/mascote-vermelhao/crt.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Vermelhão digita em um computador de tubo vermelho"
+        },
+        {
+          "id": "envelope",
+          "src": "assets/projects/mascote-vermelhao/envelope.webp",
+          "type": "image",
+          "selected": true,
+          "x": 50,
+          "y": 50,
+          "alt": "Luvas brancas colocam um cartão vermelho em um envelope"
+        }
+      ]
+    },
+    {
+      "id": "mrv",
+      "name": "MRV",
+      "title": "MRV",
+      "selected": true,
+      "status": "published",
+      "revision": "20261207-portfolio",
+      "cover": "sala",
+      "discipline": "Direção de arte · Imagem e movimento",
+      "description": "Uma sala de estar em miniatura para o dia do jogo. A televisão marca o gol enquanto a animação desmonta a sala, peça por peça.",
+      "media": [
+        {
+          "id": "sala",
+          "src": "assets/projects/mrv/sala.mp4",
+          "poster": "assets/projects/mrv/sala.webp",
+          "type": "video",
+          "selected": true,
+          "x": 49,
+          "y": 49,
+          "alt": "Sala em miniatura com sofá, tapete e televisão mostrando GOL",
+          "loop": true
+        }
+      ]
     },
     {
       "id": "skol",
@@ -399,46 +593,7 @@
       ],
       "selected": true,
       "status": "wip"
-    },
-    {
-      "id": "mercado-livre",
-      "name": "Mercado Livre",
-      "title": "Mercado Livre",
-      "description": "Produto, futebol e entretenimento. Estudos de imagem que levam o amarelo da marca para cenários, objetos e situações.",
-      "discipline": "Direção de arte / Imagem",
-      "cover": "archive-29",
-      "media": [
-        {
-          "id": "archive-29",
-          "src": "assets/work/29.jpg",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Mercado Livre. imagem 1"
-        },
-        {
-          "id": "archive-37",
-          "src": "assets/work/37.jpg",
-          "type": "image",
-          "selected": true,
-          "x": 50,
-          "y": 50,
-          "alt": "Mercado Livre. imagem 2"
-        }
-      ],
-      "selected": false,
-      "status": "hidden"
-    },
-    {
-      "id": "ifood",
-      "name": "iFood",
-      "title": "iFood",
-      "selected": true,
-      "status": "wip",
-      "discipline": "Case em desenvolvimento",
-      "cover": "",
-      "media": []
     }
-  ]
+  ],
+  "portfolioRevision": "20261207-portfolio"
 }

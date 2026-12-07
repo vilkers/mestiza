@@ -46,3 +46,56 @@ h1,h2,h3,.footer-invite{font-family:var(--display);font-weight:500}.manifesto-po
     gap: 13px;
   }
 }
+
+.portfolio-visual video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-case .case-heading {
+  display: grid;
+  gap: 20px;
+}
+
+.portfolio-case .case-back,
+.portfolio-case .case-discipline {
+  font: 12px/1.5 var(--ui);
+  color: #b5b4ae;
+}
+
+.portfolio-case .case-back {
+  width: max-content;
+  padding-block: 8px;
+  border-bottom: 1px solid #ffffff50;
+}
+
+.portfolio-case .case-back:hover {
+  color: #fff;
+}
+
+.portfolio-case .case-heading p[data-case-description] {
+  max-width: 56ch;
+  color: #d5d3cc;
+  font-size: clamp(16px, 1.5vw, 21px);
+  line-height: 1.52;
+}
+
+@media (max-width: 700px) {
+  .portfolio-banners .project-banner.project-banner--mrv {
+    height: clamp(360px, 103vw, 510px);
+    min-height: 0;
+    background: #081f18;
+  }
+
+  .project-banner--mrv > .project-still {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    mask-image: linear-gradient(#000 82%, transparent);
+  }
+
+  .project-banner--mrv .project-banner-link {
+    gap: 12px;
+    padding-bottom: 25px;
+  }
+}
