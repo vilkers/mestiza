@@ -212,3 +212,48 @@ footer span { color: var(--soft); text-align: right; }
   footer a { gap: 6px; }
   footer svg { width: 14px; height: 14px; }
 }
+
+.has-banner { padding-top: 0; }
+.has-banner .masthead {
+  position: fixed;
+  left: var(--gutter);
+  right: var(--gutter);
+}
+.has-banner article { padding-top: 0; }
+.has-banner .intro {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(490px, 72svh, 760px);
+  margin-inline: calc(-1 * var(--gutter));
+  padding: 115px var(--gutter) clamp(34px, 5vw, 72px);
+  background: #0a100e;
+}
+.banner, .banner video, .banner::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+.banner { z-index: -1; overflow: hidden; }
+.banner video { display: block; object-fit: cover; object-position: center 41%; }
+.banner::after {
+  content: "";
+  background: linear-gradient(180deg, #0009, #0000 30%, #0002 52%, #080808db), linear-gradient(90deg, #0007, #0000 67%);
+}
+.has-banner .intro h1 {
+  width: min(100%, 11ch);
+  margin: clamp(10px, 2vw, 22px) 0 0;
+  text-shadow: 0 2px 24px #0008;
+}
+.has-banner .description { margin-top: clamp(28px, 5vw, 66px); }
+#banner-toggle {
+  position: absolute;
+  inset: auto var(--gutter) clamp(34px, 5vw, 72px) auto;
+  min-height: 44px;
+  background: #10101081;
+  backdrop-filter: blur(12px);
+}
+#banner-toggle:hover { background: #ffffff29; }
+@media (max-width: 680px) {
+  .has-banner .intro { min-height: clamp(420px, 68svh, 560px); padding-bottom: 76px; }
+  .banner video { object-position: 50% 42%; }
+  .banner::after { background: linear-gradient(180deg, #0009, #0000 28%, #0002 48%, #080808e8); }
+  #banner-toggle { bottom: 16px; }
+}

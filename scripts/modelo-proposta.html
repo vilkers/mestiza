@@ -8,8 +8,8 @@
   <title>Proposta · Mestiza</title>
   <link rel="icon" href="/assets/favicon-moeda.png">
   <link rel="stylesheet" href="/css/type-system.css?v=20261123-fonte">
-  <link rel="stylesheet" href="../recursos/proposta.css?v=20261209-editorial">
-  <script src="../recursos/proposta.js?v=20261209-editorial" defer></script>
+  <link rel="stylesheet" href="../recursos/proposta.css?v=20261209-banner">
+  <script src="../recursos/proposta.js?v=20261209-banner" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -31,10 +31,17 @@
 
     <article id="proposal" hidden aria-labelledby="title">
       <header class="intro">
-        <p id="client" class="label"></p>
-        <h1 id="title" tabindex="-1"></h1>
-        <p id="description" class="description"></p>
+        <div id="banner" class="banner" hidden>
+          <video id="banner-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="intro-heading">
+          <p id="client" class="label"></p>
+          <h1 id="title" tabindex="-1"></h1>
+        </div>
+        <button id="banner-toggle" type="button" hidden>Reproduzir vídeo</button>
       </header>
+
+      <p id="description" class="description"></p>
 
       <dl id="details" class="details"></dl>
 

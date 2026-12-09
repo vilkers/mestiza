@@ -29,6 +29,35 @@ async function setVideoSource(video, study, key) {
   video.src = URL.createObjectURL(new Blob([bytes], { type: "video/mp4" }));
 }
 
+async function renderBanner(study, key) {
+  const video = byId("banner-video");
+  const toggle = byId("banner-toggle");
+  video.poster = study.poster || "";
+  video.muted = true;
+  byId("banner").hidden = false;
+  document.body.classList.add("has-banner");
+
+  try {
+    await setVideoSource(video, study, key);
+  } catch {
+    return;
+  }
+
+  const updateToggle = () => {
+    toggle.textContent = video.paused ? "Reproduzir vídeo" : "Pausar vídeo";
+  };
+  video.addEventListener("play", updateToggle);
+  video.addEventListener("pause", updateToggle);
+  toggle.addEventListener("click", () => {
+    if (video.paused) video.play().catch(updateToggle);
+    else video.pause();
+  });
+  toggle.hidden = false;
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.play().catch(updateToggle);
+  }
+}
+
 function renderStudies(studies, key) {
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   for (const study of studies) {
@@ -122,7 +151,10 @@ function renderProposal(proposal, key) {
     byId("terms").append(line);
   }
   byId("terms").hidden = !proposal.terms?.length;
-  renderStudies(proposal.studies ?? [], key);
+  const studies = proposal.studies ?? [];
+  const banner = studies.find(study => study.placement === "banner" && study.file);
+  if (banner) renderBanner(banner, key);
+  renderStudies(studies.filter(study => study !== banner), key);
   document.title = `${proposal.client} · Proposta Mestiza`;
   byId("access").hidden = true;
   byId("proposal").hidden = false;
