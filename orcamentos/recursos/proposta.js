@@ -136,7 +136,7 @@ form.addEventListener("submit", async event => {
   feedback.textContent = "";
   passwordInput.removeAttribute("aria-invalid");
   try {
-    const response = await fetch("proposta.json");
+    const response = await fetch("proposta.json", { cache: "no-store" });
     if (!response.ok) throw new Error("Proposal unavailable");
     const envelope = await response.json();
     const { proposal, key } = await openProposal(envelope, password);

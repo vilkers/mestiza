@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="theme-color" content="#f8f6f1">
+  <meta name="theme-color" content="#080808">
   <title>Proposta · Mestiza</title>
   <link rel="icon" href="/assets/favicon-moeda.png">
-  <link rel="stylesheet" href="../recursos/proposta.css">
-  <script src="../recursos/proposta.js" defer></script>
+  <link rel="stylesheet" href="/css/type-system.css?v=20261123-fonte">
+  <link rel="stylesheet" href="../recursos/proposta.css?v=20261209-editorial">
+  <script src="../recursos/proposta.js?v=20261209-editorial" defer></script>
 </head>
 <body>
   <header class="masthead">
-    <img class="wordmark" src="/assets/logo/logo-site-flat.png" alt="Mestiza">
+    <a class="brand" href="/" aria-label="Mestiza · início"><span class="glass-wordmark" aria-hidden="true"></span></a>
     <span class="label">Proposta comercial</span>
   </header>
 
@@ -22,7 +23,7 @@
       <form id="unlock">
         <label class="label" for="password">Senha de acesso</label>
         <input id="password" name="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
-        <button type="submit">Entrar <span aria-hidden="true">↗</span></button>
+        <button type="submit">Entrar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
         <p id="feedback" role="status"></p>
       </form>
       <noscript>Ative o JavaScript para abrir a proposta.</noscript>
@@ -37,22 +38,18 @@
 
       <dl id="details" class="details"></dl>
 
-      <section class="scope" aria-labelledby="scope-title">
-        <h2 class="label" id="scope-title">Escopo de entrega</h2>
-        <div class="scope-heading">Descrição de produção</div>
-        <dl id="scope"></dl>
-      </section>
-
       <section id="studies-section" aria-labelledby="studies-title" hidden>
-        <h2 class="label" id="studies-title">Estudos de pós-produção</h2>
+        <h2 id="studies-title">Estudos de pós-produção</h2>
         <div id="studies" class="studies"></div>
       </section>
 
+      <section class="scope" aria-labelledby="scope-title">
+        <h2 id="scope-title">Escopo de entrega</h2>
+        <dl id="scope"></dl>
+      </section>
+
       <section class="investment" aria-labelledby="investment-title">
-        <div>
-          <h2 class="label" id="investment-title">Investimento</h2>
-          <p class="investment-note">Valor do projeto</p>
-        </div>
+        <h2 class="label" id="investment-title">Investimento</h2>
         <p id="amount"></p>
         <div id="terms" hidden></div>
       </section>
@@ -60,7 +57,7 @@
   </main>
 
   <footer>
-    <a href="mailto:hablar@mestiza.work">hablar@mestiza.work</a>
+    <a href="mailto:hablar@mestiza.work">hablar@mestiza.work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     <span class="label" lang="es">Haz lo que quieras hacer.</span>
   </footer>
 </body>

@@ -15,6 +15,7 @@ function inlineAsset(path, mime) {
 }
 
 const salt = webcrypto.getRandomValues(new Uint8Array(16));
+const revision = Buffer.from(salt.subarray(0, 6)).toString("hex");
 const iv = webcrypto.getRandomValues(new Uint8Array(12));
 const encoder = new TextEncoder();
 const material = await webcrypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveKey"]);
@@ -35,7 +36,7 @@ for (const [index, study] of (proposal.studies ?? []).entries()) {
     const encryptedVideo = await webcrypto.subtle.encrypt(
       { name: "AES-GCM", iv: videoIv }, key, bytes
     );
-    study.file = `estudo-${index + 1}.enc`;
+    study.file = `estudo-${index + 1}-${revision}.enc`;
     study.iv = toBase64(videoIv);
     delete study.video;
     await writeFile(resolve(outputDirectory, study.file), Buffer.from(encryptedVideo));
