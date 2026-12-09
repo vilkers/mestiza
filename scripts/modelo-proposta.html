@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#080808">
+  <title>Proposta · Mestiza</title>
+  <link rel="icon" href="/assets/favicon-moeda.png">
+  <link rel="stylesheet" href="../recursos/proposta.css">
+  <script src="../recursos/proposta.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <img class="wordmark" src="/assets/logo/logo-horizontal.png" alt="Mestiza">
+    <span class="label">Proposta comercial</span>
+  </header>
+
+  <main>
+    <section id="access" class="access" aria-labelledby="access-title">
+      <h1 id="access-title">Acessar proposta</h1>
+      <form id="unlock">
+        <label class="label" for="password">Senha de acesso</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
+        <button type="submit">Entrar <span aria-hidden="true">↗</span></button>
+        <p id="feedback" role="status"></p>
+      </form>
+      <noscript>Ative o JavaScript para abrir a proposta.</noscript>
+    </section>
+
+    <article id="proposal" hidden aria-labelledby="title">
+      <header class="intro">
+        <p id="client" class="label"></p>
+        <h1 id="title" tabindex="-1"></h1>
+        <p id="description" class="description"></p>
+      </header>
+
+      <section id="studies-section" aria-labelledby="studies-title" hidden>
+        <h2 class="label" id="studies-title">Estudos de pós-produção</h2>
+        <div id="studies" class="studies"></div>
+      </section>
+
+      <section class="scope" aria-labelledby="scope-title">
+        <h2 class="label" id="scope-title">Escopo</h2>
+        <dl id="scope"></dl>
+      </section>
+
+      <section class="investment" aria-labelledby="investment-title">
+        <div>
+          <h2 class="label" id="investment-title">Investimento</h2>
+          <p id="amount"></p>
+        </div>
+        <div id="terms" hidden></div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <a href="mailto:hablar@mestiza.work">hablar@mestiza.work</a>
+    <span class="label" lang="es">Haz lo que quieras hacer.</span>
+  </footer>
+</body>
+</html>
