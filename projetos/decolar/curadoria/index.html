@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#141217">
+  <title>Curadoria Decolar · Mestiza</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="curadoria.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a href="../">← Case Decolar</a>
+    <span>Mestiza</span>
+  </header>
+  <main>
+    <header class="intro">
+      <h1>Curadoria Decolar</h1>
+      <p>Marque as peças que você quer levar para o case.</p>
+    </header>
+    <section class="controls" id="filters" aria-label="Filtros da galeria" hidden>
+      <label>Projeto<select id="project"><option value="">Todos os projetos</option></select></label>
+      <label>Formato<select id="format">
+        <option value="">Todos os formatos</option><option>Imagem</option><option>Vídeo</option><option>Áudio</option>
+      </select></label>
+      <label>Busca<input id="search" type="search" placeholder="Cena, projeto ou data"></label>
+      <label class="only"><input type="checkbox" id="only"> Só escolhidas</label>
+    </section>
+    <div class="toolbar">
+      <p id="results" aria-live="polite">Carregando galeria…</p>
+      <div class="shortlist">
+        <span id="picked" aria-live="polite"></span>
+        <button id="export" disabled>Baixar seleção</button>
+      </div>
+    </div>
+    <div class="grid" id="gallery" aria-label="Peças do Magnific"></div>
+    <button class="more" id="more" hidden>Carregar mais</button>
+    <p class="hint" id="status" role="status"></p>
+  </main>
+  <dialog id="preview" aria-labelledby="preview-title">
+    <header>
+      <h2 id="preview-title"></h2>
+      <form method="dialog"><button aria-label="Fechar prévia">Fechar</button></form>
+    </header>
+    <div id="player"></div>
+    <footer><a id="original" target="_blank" rel="noopener noreferrer">Abrir original no Magnific</a></footer>
+  </dialog>
+</body>
+</html>
