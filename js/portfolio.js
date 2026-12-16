@@ -50,7 +50,9 @@
 
  const banners=document.querySelector('[data-work-banners]');
  if(banners){
-  for(const project of projects){
+  const requestedProject=banners.dataset.workBanners;
+  const listedProjects=requestedProject?projects.filter(project=>project.id===requestedProject):projects;
+  for(const project of listedProjects){
    const cover=coverFor(project);
    const wip=project.status==='wip';
    const section=create('article','project-banner'+(wip?' project-banner--wip':'')+' project-banner--'+project.id);section.setAttribute('aria-label','Projeto '+project.name+(wip?' — WIP':''));
